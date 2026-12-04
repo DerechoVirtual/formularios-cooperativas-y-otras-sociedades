@@ -1,25 +1,15 @@
 ---
 name: indice
-description: "Índice de los 112 formularios de Cooperativas, sociedades laborales y otras formas de empresa. Úsala cuando el usuario pida un documento de esta materia y no esté claro qué formulario usar: propone el adecuado y lo abre. Requiere Jurisprudenciator."
+description: "Índice de los 63 formularios de Cooperativas, sociedades laborales y otras formas de empresa — Demandas y solicitudes, Escritos de trámite y Comunicaciones y cartas. Úsala cuando el usuario pida un documento de esta materia y no esté claro qué formulario usar: propone el adecuado y lo abre. Requiere Jurisprudenciator."
 ---
 
-# Cooperativas, sociedades laborales y otras formas de empresa: índice de formularios
+# Cooperativas, sociedades laborales y otras formas de empresa — Demandas y solicitudes, Escritos de trámite y Comunicaciones y cartas: índice de formularios
 
-> Plugin `formularios-cooperativas-y-otras-sociedades` · 112 formularios · normativa revisada el 25-11-2026.
+> Plugin `formularios-cooperativas-y-otras-sociedades` · 63 formularios · normativa revisada el 25-11-2026.
 
 ## Qué es
 
 Para las formas societarias especiales: cooperativas (estatutos, asambleas, consejo rector, altas y bajas de socios, reembolsos), sociedades laborales y participadas, sociedades agrarias de transformación, de garantía recíproca, agrupaciones de interés económico, comanditarias y colectivas, sociedades profesionales y protocolo familiar.
-
-## Cómo se usa
-
-Cuéntale a Claude qué documento necesitas y para qué caso. Esta skill busca en la lista de abajo el formulario que mejor encaja (por tipo de documento y por su nombre) y lo abre. Si hay dos o tres que encajan, te los propone para que elijas.
-
-Ejemplos de petición:
-
-- «Estatutos de una cooperativa de trabajo asociado»
-- «Solicitud de baja voluntaria de un socio cooperativista»
-- «Estatutos de una agrupación de interés económico»
 
 ## Instrucciones para Claude
 
@@ -46,11 +36,19 @@ Cita solo lo que devuelva Jurisprudenciator (artículo vigente, ECLI o ROJ, dato
 
 ### Cómo elegir
 
-Busca por tipo de documento y por nombre. Cada formulario es una skill de este plugin (`/formularios-cooperativas-y-otras-sociedades:<skill>`). Si dudas entre dos, elige el que mejor encaje con los hechos y dilo; si la petición es ambigua, propón al usuario los dos o tres formularios que mejor encajan y pregúntale cuál quiere. Las reglas del tema están en `marco.md`.
+Busca por tipo de documento y por nombre. Cada formulario es una skill de este plugin (`/formularios-cooperativas-y-otras-sociedades:<skill>`). Si dudas entre dos, elige el que mejor encaje con los hechos y dilo; si la petición es ambigua, propón al usuario los dos o tres formularios que mejor encajan y pregúntale cuál quiere. Las reglas del tema están en `marco.md` y el procedimiento obligatorio de todos los formularios, en `procedimiento.md` (ambos en esta carpeta).
 
 ### Cómo usar el formulario elegido
 
-Invoca su skill. Si esa skill no aparece en tu lista de skills disponibles (puede pasar cuando hay muchas skills instaladas), lee directamente su fichero `SKILL.md`: está en la carpeta hermana de esta (`../<skill>/SKILL.md`). Síguelo igual que si la hubieras invocado: el formulario que se rellena está en `../<skill>/assets/formulario.md` y la guía del tema es el `marco.md` de esta carpeta.
+Invoca su skill. Si no aparece en tu lista de skills disponibles, lee directamente `../<skill>/SKILL.md` y síguelo igual: el formulario está en `../<skill>/assets/formulario.md`.
+
+### Otras partes de esta colección
+
+Si el formulario que se pide no está en esta lista, puede estar en otra parte (plugin aparte, también con Jurisprudenciator):
+
+- `formularios-cooperativas-y-otras-sociedades-actas-1`: Actas, estatutos y escrituras I
+- `formularios-cooperativas-y-otras-sociedades-actas-2`: Actas, estatutos y escrituras II
+- `formularios-cooperativas-y-otras-sociedades-contratos`: Contratos y pactos
 
 ### Demandas, peticiones y solicitudes iniciales (2)
 
@@ -58,66 +56,6 @@ Invoca su skill. Si esa skill no aparece en tu lista de skills disponibles (pued
 |---|---|---|
 | MER-0424 | Demanda del socio contra el acuerdo del consejo rector que califica su baja en la cooperativa | `demanda-socio-contra-acuerdo-consejo-rector-califica-mer-0424` |
 | MER-0462 | Demanda de impugnación de un acuerdo nulo o anulable de la asamblea general de una cooperativa | `demanda-impugnacion-acuerdo-nulo-anulable-asamblea-mer-0462` |
-
-### Contratos, pactos y cláusulas (6)
-
-| Código | Formulario | Skill |
-|---|---|---|
-| MER-0366 | Acuerdo de reembolso de aportaciones al socio que causa baja en una cooperativa | `acuerdo-reembolso-aportaciones-socio-causa-baja-mer-0366` |
-| MER-0367 | Acuerdo de constitución de una unión temporal de empresas (UTE) | `acuerdo-constitucion-union-temporal-empresas-ute-mer-0367` |
-| MER-0368 | Acuerdo del consejo rector de una cooperativa sobre la admisión o denegación de un socio | `acuerdo-consejo-rector-cooperativa-sobre-admision-mer-0368` |
-| MER-0369 | Protocolo de empresa familiar | `protocolo-empresa-familiar-mer-0369` |
-| MER-0374 | Acuerdo de la junta general de adoptar la calificación de sociedad laboral | `acuerdo-junta-general-adoptar-calificacion-sociedad-mer-0374` |
-| MER-0426 | Contrato de venta de aportaciones al capital de una cooperativa a un tercero no socio | `contrato-venta-aportaciones-capital-cooperativa-mer-0426` |
-
-### Estatutos, actas, certificaciones y escrituras (43)
-
-| Código | Formulario | Skill |
-|---|---|---|
-| MER-0384 | Convocatoria del consejo rector por consejeros ante la inacción del presidente | `convocatoria-consejo-rector-consejeros-ante-inaccion-mer-0384` |
-| MER-0386 | Certificación de los acuerdos del consejo rector de una cooperativa | `certificacion-acuerdos-consejo-rector-cooperativa-mer-0386` |
-| MER-0402 | Convocatoria de la asamblea constituyente de una cooperativa | `convocatoria-asamblea-constituyente-cooperativa-mer-0402` |
-| MER-0403 | Anuncio de convocatoria de asamblea general ordinaria o extraordinaria de una cooperativa | `anuncio-convocatoria-asamblea-general-ordinaria-mer-0403` |
-| MER-0410 | Anuncio del acuerdo de disolución de una cooperativa | `anuncio-acuerdo-disolucion-cooperativa-mer-0410` |
-| MER-0412 | Acta de asamblea general ordinaria de una cooperativa | `acta-asamblea-general-ordinaria-cooperativa-mer-0412` |
-| MER-0413 | Acta de asamblea general universal de una cooperativa | `acta-asamblea-general-universal-cooperativa-mer-0413` |
-| MER-0414 | Acta de disolución y liquidación de una unión temporal de empresas | `acta-disolucion-liquidacion-union-temporal-empresas-mer-0414` |
-| MER-0415 | Escritura pública de constitución de una unión temporal de empresas | `escritura-publica-constitucion-union-temporal-empresas-mer-0415` |
-| MER-0416 | Estatutos de una agrupación de interés económico | `estatutos-agrupacion-interes-economico-mer-0416` |
-| MER-0417 | Escritura pública de constitución de una agrupación europea de interés económico | `escritura-publica-constitucion-agrupacion-europea-mer-0417` |
-| MER-0418 | Escritura de constitución de una sociedad limitada profesional | `escritura-constitucion-sociedad-limitada-profesional-mer-0418` |
-| MER-0419 | Estatutos sociales de una sociedad limitada profesional | `estatutos-sociales-sociedad-limitada-profesional-mer-0419` |
-| MER-0420 | Estatutos sociales de una sociedad colectiva | `estatutos-sociales-sociedad-colectiva-mer-0420` |
-| MER-0421 | Certificación de alta de un socio en una SAT, con o sin ampliación de capital | `certificacion-alta-socio-sat-sin-ampliacion-capital-mer-0421` |
-| MER-0422 | Certificación del nombramiento de una nueva junta rectora de una SAT | `certificacion-nombramiento-nueva-junta-rectora-sat-mer-0422` |
-| MER-0423 | Certificación de baja de un socio de una SAT, con o sin reducción de capital | `certificacion-baja-socio-sat-sin-reduccion-capital-mer-0423` |
-| MER-0427 | Estatutos sociales de una sociedad de garantía recíproca | `estatutos-sociales-sociedad-garantia-reciproca-mer-0427` |
-| MER-0428 | Estatutos de una unión temporal de empresas (UTE) | `estatutos-union-temporal-empresas-ute-mer-0428` |
-| MER-0429 | Estatutos sociales de una sociedad anónima laboral | `estatutos-sociales-sociedad-anonima-laboral-mer-0429` |
-| MER-0436 | Acta de asamblea de cooperativa que acuerda demandar a consejeros sin constar en el orden del día | `acta-asamblea-cooperativa-acuerda-demandar-consejeros-mer-0436` |
-| MER-0437 | Acta de asamblea de cooperativa que acuerda disolver, liquidar o reactivar la sociedad | `acta-asamblea-cooperativa-acuerda-disolver-liquidar-mer-0437` |
-| MER-0439 | Acta de una reunión del consejo rector de una cooperativa | `acta-reunion-consejo-rector-cooperativa-mer-0439` |
-| MER-0440 | Acta del consejo rector de una cooperativa que nombra consejero delegado | `acta-consejo-rector-cooperativa-nombra-consejero-mer-0440` |
-| MER-0441 | Convocatoria de reunión del consejo rector de una cooperativa | `convocatoria-reunion-consejo-rector-cooperativa-mer-0441` |
-| MER-0442 | Convocatoria de asamblea general ordinaria o extraordinaria de una cooperativa | `convocatoria-asamblea-general-ordinaria-extraordinaria-mer-0442` |
-| MER-0444 | Escritura pública de constitución de una cooperativa | `escritura-publica-constitucion-cooperativa-mer-0444` |
-| MER-0446 | Estatutos sociales de una sociedad comanditaria simple | `estatutos-sociales-sociedad-comanditaria-simple-mer-0446` |
-| MER-0447 | Escritura pública de constitución de una sociedad comanditaria simple | `escritura-publica-constitucion-sociedad-comanditaria-mer-0447` |
-| MER-0450 | Estatutos sociales de una sociedad limitada laboral | `estatutos-sociales-sociedad-limitada-laboral-mer-0450` |
-| MER-0451 | Escritura de constitución de una sociedad laboral limitada o anónima | `escritura-constitucion-sociedad-laboral-limitada-mer-0451` |
-| MER-0452 | Escritura de constitución de una sociedad de garantía recíproca | `escritura-constitucion-sociedad-garantia-reciproca-mer-0452` |
-| MER-0453 | Escritura de acta fundacional de una sociedad agraria de transformación | `escritura-acta-fundacional-sociedad-agraria-mer-0453` |
-| MER-0454 | Escritura pública de constitución de una agrupación de interés económico | `escritura-publica-constitucion-agrupacion-interes-mer-0454` |
-| MER-0455 | Estatutos sociales de una sociedad comanditaria por acciones | `estatutos-sociales-sociedad-comanditaria-acciones-mer-0455` |
-| MER-0456 | Estatutos sociales de una sociedad agraria de transformación | `estatutos-sociales-sociedad-agraria-transformacion-mer-0456` |
-| MER-0457 | Escritura de constitución de una sociedad colectiva, con o sin socio industrial | `escritura-constitucion-sociedad-colectiva-sin-socio-mer-0457` |
-| MER-0458 | Convocatoria de asamblea general de una cooperativa con notificación individual a cada socio | `convocatoria-asamblea-general-cooperativa-notificacion-mer-0458` |
-| MER-0459 | Escritura pública de constitución de una sociedad comanditaria por acciones | `escritura-publica-constitucion-sociedad-comanditaria-mer-0459` |
-| MER-0464 | Acta de asamblea de cooperativa sobre aportaciones no dinerarias y nuevas aportaciones de socios | `acta-asamblea-cooperativa-sobre-aportaciones-no-mer-0464` |
-| MER-0467 | Acta del consejo rector de una cooperativa que nombra y cesa al gerente | `acta-consejo-rector-cooperativa-nombra-cesa-gerente-mer-0467` |
-| MER-0469 | Acta del consejo rector de una cooperativa que acuerda la baja obligatoria y expulsión de un socio | `acta-consejo-rector-cooperativa-acuerda-baja-mer-0469` |
-| MER-0478 | Estatutos de una fundación | `estatutos-fundacion-mer-0478` |
-
 ### Comunicaciones, requerimientos y cartas (44)
 
 | Código | Formulario | Skill |
@@ -166,7 +104,6 @@ Invoca su skill. Si esa skill no aparece en tu lista de skills disponibles (pued
 | MER-0475 | Solicitud de ingreso como socio en una cooperativa | `solicitud-ingreso-como-socio-cooperativa-mer-0475` |
 | MER-0476 | Comunicación del socio al consejo rector de su baja voluntaria en la cooperativa | `comunicacion-socio-consejo-rector-baja-voluntaria-mer-0476` |
 | MER-0477 | Solicitud de socios al consejo rector para convocar asamblea general extraordinaria de cooperativa | `solicitud-socios-consejo-rector-convocar-asamblea-mer-0477` |
-
 ### Escritos de trámite y otros (17)
 
 | Código | Formulario | Skill |
